@@ -1,0 +1,17 @@
+body{
+  background-color: thistle;
+  margin: 10;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+  font-size: 40px;
+  color: firebrick;
+  text-align: center;
+}
+p{
+  color: hotpink;
+  background-color: beige;
+  text-align: center;
+  font-size: large;
+}
